@@ -1,0 +1,62 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pym
+*.pdb
+
+# ==========================
+# Virtual Environment
+# ==========================
+venv/
+.env/
+.env.local
+.env.*.local
+
+# ==========================
+# Flask / SQLAlchemy / DB
+# ==========================
+instance/
+*.sqlite3
+*.db
+*.log
+
+# ==========================
+# IDE / Editor
+# ==========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln
+*.swp
+*.DS_Store
+
+# ==========================
+# Mac / Linux / Windows
+# ==========================
+*.bak
+*.tmp
+*.swp
+Thumbs.db
+Desktop.ini
+
+# ==========================
+# Coverage / Testing
+# ==========================
+htmlcov/
+.coverage
+.tox/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# ==========================
+# Node / front-end (if any)
+# ==========================
+node_modules/
+dist/
+build/
